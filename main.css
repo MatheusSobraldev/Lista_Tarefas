@@ -1,0 +1,142 @@
+body {
+    background-color: #D7E8BC; 
+    color: #333;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    background-color: #6F8D6A; 
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: bold;
+    font-style: italic;
+    text-transform: uppercase;
+    border-bottom: 6px solid #556B4E; 
+}
+
+header button {
+    background-color: #E38B29; 
+    margin-left: 20px;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+header button:hover {
+    background-color: #d9791f;
+}
+
+form {
+    padding: 15px;
+    text-align: center;
+    margin: 25px auto;
+    border-radius: 12px;
+    border: 2px solid #6F8D6A;
+    background-color: #FDF4EC; 
+    max-width: 500px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form h2 {
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-style: italic;
+    color: #6F8D6A;
+}
+
+form input,
+form button {
+    padding: 10px;
+    font-style: normal;
+    margin: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #E38B29;
+    border: none;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+form button:hover {
+    background-color: #d9791f;
+}
+
+#botao-cancelar {
+    background-color: #C44536;
+    border: none;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#botao-cancelar:hover {
+    background-color: #a83228;
+}
+
+#Lista-Tarefas {
+  list-style: none; 
+  padding: 0;
+}
+
+.tarefa {
+  background: white;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: transform 0.2s;
+}
+
+.tarefa .nome {
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.tarefa .hora{
+  font-size: 0.9rem;
+  color: #777;
+  margin-left: 12px;
+}
+
+.tarefa .dia{
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.tarefa .detalhes {
+  display: flex;
+  gap: 10px;
+}
+
+.tarefa .excluir{
+    background-color: #C44536;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.nome.concluida {
+    text-decoration: line-through;
+    color: gray;
+}
+
+
+
+
